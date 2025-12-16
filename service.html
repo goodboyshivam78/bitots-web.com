@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css"
+        integrity="sha512-5Hs3dF2AEPkpNAR7UiOHba+lRSJNeM2ECkwxUIxC1Q/FLycGTbNapWXB4tP889k5T5Ju8fs4b1P5z/iB4nMfSQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/Anim.css">
+    <title>Bitots</title>
+    <link rel="icon" type="image/x-icon" href="Img/Bitots.png">
+</head>
+
+<body>
+
+    <!-- navbar  -->
+    <i class="fa fa-xing" aria-hidden="true"></i>
+    <header class="flx navBar">
+        <div class="menu-bar" onclick="toggleMenu()"><i class="fa-solid fa-bars"></i></div>
+        <ul class="flx lnks">
+            <li><a href="index.html">Home</a></li>
+            <li><a class="activ" href="service.html">Services</a></li>
+            <li><a href="project-gall.html">Project Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </header>
+
+    <!-- hero section starts-->
+    <section class="hro1">
+        <div class="img-content">
+            <div class="flx nav2">
+                <h1 class="anim3"><a href="#"></a>Bitots</h1>
+                <div class="menu-bar2 anim2" onclick="toggle2Menu()"><i class="fa-solid fa-hashtag"></i></div>
+                <ul class="flx lnks2 anim2">
+                    <li><a href="#"><i class="fa-brands fa-x-twitter"></i></a></li>
+                    <li><a href="#"><i class="fa-brands fa-linkedin"></i></a></li>
+                    <li><a href="https://www.facebook.com/profile.php?id=61570514837302&mibextid=ZbWKwL" target="_blank"><i class="fa-brands fa-facebook"></i></a></li>
+                    <li><a href="#"><i class="fa-brands fa-instagram"></i></a></li>
+                    <!-- <li><a href="#"><i class="fa-solid fa-diagram-project"></i></a></li> -->
+                </ul>
+            </div>
+            <div class="flx nav3">
+                <div class="go-to-menu anim3">
+                    Go to
+                    <ul class="hidden-links">
+                        <li><a href="#faq">FAQs</a></li>
+                        <li><a href="#tech">Technologies</a></li>
+                        <li><a href="#goals">Company Goals</a></li>
+                    </ul>
+                  </div>
+                <ul class="flx lnks3 anim3">
+                    <li><a href="#faq">FAQs</a></li>
+                    <li><a href="#tech">Technologies</a></li>
+                    <li><a href="#goals">Company Goals</a></li>
+                    <li><a href="#"></a></li>
+                </ul>
+            </div>
+    </section>
+    <!-- hero section ends  -->
+
+    <!-- FAQ section -->
+
+    <section id="faq" class="sec faq-section">
+        <h2>Questions Related to Service</h2>
+        <div class="faq-container">
+
+            <!-- FAQ 1 -->
+            <div class="faq-item anim4">
+                <div class="faq-question" onclick="toggleFAQ(1)">
+                    <h2><strong>1. What We Offer?</strong></h2>
+                    <span class="toggle-icon" id="icon1">+</span>
+                </div>
+                <div class="faq-answer" id="answer1">
+                    <p class="s-p-li">We provide a wide range of services to meet your business needs:</p>
+                    <ul class="s-ul">
+                        <li class="s-p-li">Custom website development tailored to your goals.</li>
+                        <li class="s-p-li">Frontend and backend development for seamless performance.</li>
+                        <li class="s-p-li">Responsive UI/UX design for enhanced user experience.</li>
+                        <li class="s-p-li">Web solutions for businesses like e-commerce, health, and education.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- FAQ 2 -->
+            <div class="faq-item anim4">
+                <div class="faq-question" onclick="toggleFAQ(2)">
+                    <h2><strong>2. How Clients Can Deal With Us?</strong></h2>
+                    <span class="toggle-icon" id="icon2">+</span>
+                </div>
+                <div class="faq-answer" id="answer2">
+                    <p class="s-p-li">Our process ensures smooth communication and delivery:</p>
+                    <ul class="s-ul">
+                        <li class="s-p-li">Step 1: Contact us (Contact Page) via email, phone, or website form.</li>
+                        <li class="s-p-li">Step 2: We schedule a consultation to understand your needs.</li>
+                        <li class="s-p-li">Step 3: Receive a detailed proposal and timeline.</li>
+                        <li class="s-p-li">Step 4: Development begins with regular updates and feedback.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- FAQ 3 -->
+            <div class="faq-item anim4">
+                <div class="faq-question" onclick="toggleFAQ(3)">
+                    <h2><strong>3. Key Features</strong></h2>
+                    <span class="toggle-icon" id="icon3">+</span>
+                </div>
+                <div class="faq-answer" id="answer3">
+                    <p class="s-p-li">Our services include industry-standard features, such as:</p>
+                    <ul class="s-ul">
+                        <li class="s-p-li">Fully responsive and mobile-friendly websites.</li>
+                        <li class="s-p-li">SEO-optimized design for better search engine ranking.</li>
+                        <li class="s-p-li">Scalable solutions to support business growth.</li>
+                        <li class="s-p-li">Secure coding practices for maximum safety.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- FAQ 4 -->
+            <div class="faq-item anim4">
+                <div class="faq-question" onclick="toggleFAQ(4)">
+                    <h2><strong>4. Key Benefits</strong></h2>
+                    <span class="toggle-icon" id="icon4">+</span>
+                </div>
+                <div class="faq-answer" id="answer4">
+                    <p class="s-p-li">Working with us brings multiple benefits:</p>
+                    <ul class="s-ul">
+                        <li class="s-p-li">Improved online presence to attract more customers.</li>
+                        <li class="s-p-li">Cost-effective solutions that fit your budget.</li>
+                        <li class="s-p-li">Increased user engagement and website traffic.</li>
+                        <li class="s-p-li">Reliable support for long-term growth and updates.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- FAQ 5 -->
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(5)">
+                    <h2><strong>5. How Do I Get Profit By Creating A Website?</strong></h2>
+                    <span class="toggle-icon" id="icon5">+</span>
+                </div>
+                <div class="faq-answer" id="answer5">
+                    <p class="s-p-li">Creating a website offers numerous business benefits and profits:</p>
+                    <ul class="s-ul">
+                        <li class="s-p-li"><strong>Wider Reach:</strong> Your business becomes accessible to customers globally, 24/7.
+                        </li>
+                        <li class="s-p-li"><strong>Increased Sales:</strong> A well-designed website attracts new customers and
+                            increases conversions.</li>
+                        <li class="s-p-li"><strong>Cost-effective Marketing:</strong> Websites are a cheaper and more effective way to
+                            promote your services.</li>
+                        <li class="s-p-li"><strong>Improved Credibility:</strong> A professional website builds trust and makes your
+                            business look authentic.</li>
+                        <li class="s-p-li"><strong>Competitive Edge:</strong> Stay ahead of competitors by showcasing your services and
+                            products online.</li>
+                        <li class="s-p-li"><strong>Streamline Operations:</strong> Automate tasks like scheduling and 
+                            reporting to save time and reduce costs.</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+
+    <!-- technology cards  -->
+    <section id="tech" class="sec">
+        <h2>Technologies We Use</h2>
+        <div class="card-container">
+            <!-- Frontend Card -->
+            <div class="card anim2">
+                <div class="card-title">Frontend Technologies</div>
+                <div class="cards-img">
+                </div>
+                <div class="card-content">
+                    <h3>HTML / CSS / Js, Bootstrap, React , Angular ---</h3><br>
+                    <p><strong>Why this is best?</strong></p>
+                    <ul class="s-ul">
+                        <li>Provide the foundation for visually stunning, responsive, and interactive user interfaces.
+                        </li>
+                        <li>Industry-standard tools for high-performance web applications.</li>
+                    </ul>
+                    <p><strong>Advantages:</strong></p>
+                    <ul class="s-ul">
+                        <li>High performance and fast rendering</li>
+                        <li>Responsive design for all devices</li>
+                        <li>Improved user experience and interactivity</li>
+                    </ul>
+                    <p><strong>Popular Websites Using It:</strong></p>
+                    <ul>
+                        <li><strong>Facebook</strong> - (HTML, CSS, JavaScript)</li>
+                        <li><strong>Twitter</strong> - (Bootstrap)</li>
+                        <li><strong>Google</strong> - Angular</li>
+                        <li><strong>Netflix</strong> - React</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Backend Card -->
+            <div class="card anim3">
+                <div class="card-title">Backend Technologies</div>
+                <div class="cards-img2">
+                </div>
+                <div class="card-content">
+                    <h3>Nodejs, Django, PHP ---</h3><br><br>
+                    <p><strong>Why this is best?</strong></p>
+                    <ul class="s-ul">
+                        <li>Handles complex logic and robust data management.</li>
+                        <li>Technologies like PHP, Django, and Node.js ensure that the server-side logic runs smoothly,
+                            securely, and efficiently for all your web applications.</li>
+                    </ul>
+                    <p><strong>Advantages:</strong></p>
+                    <ul class="s-ul">
+                        <li>Fast and reliable server-side performance</li>
+                        <li>Flexibility to integrate with various databases.</li>
+                        <li>Secure and efficient APIs</li>
+                    </ul>
+                    <p><strong>Popular Websites Using It:</strong></p>
+                    <ul>
+
+                        <li><strong>Instagram</strong> - Django</li>
+                        <li><strong>LinkedIn</strong> - Node.js</li>
+                        <li><strong>PayPal</strong> - Node.js</li>
+                        <li><strong>Wikipedia</strong> - (PHP)</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="card anim2">
+                <div class="card-title">Advanced UI/UX Designs</div>
+                <div class="cards-img3">
+                </div>
+                <div class="card-content">
+                    <h3>Figma ---</h3><br>
+                    <p><strong>Why this is best?</strong></p>
+                    <ul class="s-ul">
+                        <li>Delivers intuitive and user-friendly designs.</li>
+                        <li>Enhances user engagement and satisfaction.</li>
+                    </ul>
+                    <p><strong>Advantages:</strong></p>
+                    <ul class="s-ul">
+                        <li>Improves brand identity and credibility.</li>
+                        <li>Optimizes the user journey for conversions.</li>
+                    </ul>
+                    <p><strong>Popular Websites Using It:</strong></p>
+                    <ul>
+                        <li><strong>Apple</strong> - (Clean and minimal UI/UX)</li>
+                        <li><strong>Dribbble</strong> - (Creative designs)</li>
+                        <li><strong>Behance</strong> - (Advanced portfolio designs)</li>
+                        <li><strong>Spotify</strong> - (Interactive interface)</li>
+                    </ul>
+                </div>
+            </div>
+
+
+            <!-- .Net card  -->
+            <div class="card anim3">
+                <div class="card-title">.NET Technology</div>
+                <div class="cards-img4">
+                </div>
+                <div class="card-content">
+                    <h3>.NET(Microsoft) ---</h3><br>
+                    <p><strong>Why this is best?</strong></p>
+                    <ul class="s-ul">
+                        <li>Powerful framework for building diverse applications.</li>
+                        <li>Supports cross-platform development with .NET Core.</li>
+                    </ul>
+                    <p><strong>Advantages:</strong></p>
+                    <ul class="s-ul">
+                        <li>Seamless integration with Microsoft Azure for cloud services.</li>
+                        <li>High performance and scalability for enterprise-grade solutions.</li>
+                    </ul>
+                    <p><strong>Popular Websites Using It:</strong></p>
+                    <ul>
+                        <li><strong>Stack Overflow</strong></li>
+                        <li><strong>Microsoft Office Online</strong></li>
+                        <li><strong>GoDaddy</strong></li>
+                    </ul>
+                </div>
+            </div>
+    </section>
+    <!-- ends  -->
+
+    <!-- Business Goals  -->
+    <section id="goals" class="hro2">
+        <div class="img-content pad card-content">
+            <h2 class="anim1">Conpany Visions & Goals</h2>
+            <p class="bannerCont1 anim3">
+                Our software development company creates modern websites and applications designed to meet your unique
+                needs. We help businesses build a strong online presence, streamline operations, and connect with their
+                audience effectively.<br>A professional website enhances your brand's credibility and attracts more
+                customers, leading to higher sales. With our expertise, we turn your ideas into digital solutions that
+                drive growth and success.
+            </p><br>
+            <h3 class="anim3">Goals Of Company</h3><br>
+            <ul class="s-ul anim3">
+                <li><b>Deliver Excellence:</b> Create high-quality, user-friendly, and innovative software solutions
+                    tailored to client needs.</li><br>
+                <li><b>Empower Businesses:</b> Help businesses grow by building impactful digital tools that boost
+                    online presence and revenue.</li><br>
+                <li><b>Affordable Innovation:</b> Deliver top-notch software and websites at competitive prices,
+                    ensuring value for every client.</li><br>
+                <li><b>Customer Satisfaction:</b> Build lasting relationships by providing exceptional service and
+                    support.</li>
+            </ul>
+        </div>
+    </section>
+    <!-- ends  -->
+
+
+    <!-- Design section  -->
+
+    <section class="pre-footer">
+        <div class="content">
+          <h2>Transforming Ideas into Digital Reality</h2>
+          <p>Ready to elevate your business? We craft tailor-made software solutions just for you.</p>
+          <button onclick="location.href='contact.html'" class="cta-btn">Get in Touch</button>
+        </div>
+        <div class="icon">
+          <img src="Img/handshake.png" alt="Collaboration Icon" />
+        </div>
+    </section>
+
+
+
+
+    <!-- footer  -->
+    <footer class="footer">
+        <h1>Bitots</h1> <br>
+        <div class="footer-container">
+            <!-- Company Info -->
+            <div class="footer-section">
+                <h3>Our Company</h3>
+                <p>Building exceptional websites and applications to empower your business. Let's shape the future
+                    together!</p>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="service.html">Services</a></li>
+                    <li><a href="project-gall.html">Project Gallery</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact Info -->
+            <div class="footer-section">
+                <h3>Contact Us</h3>
+                <p><strong>Email:</strong> info@bitots.com</p>
+                <p><strong>Phone:</strong> +91 7367933474</p>
+                <p class="s-ul"><strong>Location:</strong><br>
+                    MUMBAI | BIHAR | HYDERABAD
+                </p>
+            </div>
+
+            <!-- Social Media -->
+            <div class="footer-section">
+                <h3>Follow Us</h3>
+                <div class="social-icons">
+                    <a href="#" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="https://www.facebook.com/profile.php?id=61570514837302&mibextid=ZbWKwL" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#" target="_blank"><i class="fa-brands fa-x-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="copyright">
+            &copy; 2024 Bitots | All Rights Reserved. Devloped & Deigned by <a href="https://www.linkedin.com/in/shivam-singh-b40a482ba/">Shivam Singh</a>
+        </div>
+    </footer>
+
+
+
+    <script src="Js/NavToggle.js"></script>
+    <script src="Js/FaqToggle.js"></script>
+    <script src="Js/Anim.js"></script>
+
+</body>
+
+</html>
+
+<!-- Krishna Krishna Hare Hare  -->
